@@ -6,6 +6,7 @@
 * Text/buttons can be too small to see or click
 * Menu has doesn't have enough options to find what you are looking for
 * No scrolling option
+* Options at the bottom of the screen (get in the way of other functions)
 
 ## What screens should be included:
 * Home- breakdown of what applies to each profile
@@ -23,7 +24,10 @@
 * Xfinity- webiste and organization
 * Hulu
 * DVR remotes
-* <img src="http://www.laaudiofile.com/images/dish_dtvpal_dvr_remote.jpg">
 
+## Images
+<img src="http://www.laaudiofile.com/images/dish_dtvpal_dvr_remote.jpg">
+<br>
+<img src="http://cdn.iphonehacks.com/wp-content/uploads/2010/05/Netflix-iPhone2.jpg">
 
 
