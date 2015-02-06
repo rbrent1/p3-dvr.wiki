@@ -17,3 +17,10 @@ The user of the app I want to create would be someone is who pretty up to date w
 The user needs something to keep them updated with their dvr even when they aren't at home but also something that connects to their dvr when they are at home. The main reason for the app is be able to record and watch their shows on the go, use the remote section while at home and browse through their favorite channels and episodes.
 
 ## What solutions may exist to improve the overall User Experience (UX)? Reference.
+Tivo is a commonly known DVR device that has good customer service reviews but the only problem is that it is not phone or device friendly. In order to record shows there is a monthly fee for the users.
+
+iWatch DVR is on Google Play but is only for Android phones. This isn't the best solution because some users may not have an Android phone or Android platform device. When looking at the overview of the iWatch it doesn't look very organized and too simple in the fact that it doesn't cover as much as it should for what it states it does.
+
+There are other apps (Xfinity and Netlfix) that you can watch shows and/or movies but does not give you the ability to hook up to your dvr or record current shows on tv. Also for instance the app Hulu, the user must wait until the new episodes are posted on the app after the episode has aired on tv. 
+
+Overall there are many apps or other things that each have their own specificity that apply to the dvr but there isn't one that can tie in everything that a user would be looking for.  
