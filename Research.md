@@ -1,1 +1,29 @@
-Images, references
+# Research
+
+## What problems do I want to fix in current apps:
+* Buttons are too small with big fingers
+* Symbols can sometimes be to hard to recognize and understand
+* Text/buttons can be too small to see or click
+* Menu has doesn't have enough options to find what you are looking for
+* No scrolling option
+
+## What screens should be included:
+* Home- breakdown of what applies to each profile
+* Menu- shows each screen that can take you to
+* Search- ability to search shows, actors, episodes, etc.
+* Channel Listings- breakdown of each channel and a guide of their episodes
+* Remote- bluetooth or wifi ability to connect to dvr at home
+* Favorites- favorited shows all in one place
+* Shows- breakdown of show generes to search through and find new shows
+* Recorded Shows- sort through shows that you have recorded
+* Settings- ability to change things for your profile
+
+## What objects, apps and/or companies to look at:
+* Netlfix- app and website
+* Xfinity- webiste and organization
+* Hulu
+* DVR remotes
+*<img src="http://www.laaudiofile.com/images/dish_dtvpal_dvr_remote.jpg">
+
+
+
