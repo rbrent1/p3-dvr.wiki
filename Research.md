@@ -7,6 +7,7 @@
 * Menu has doesn't have enough options to find what you are looking for
 * No scrolling option
 * Options at the bottom of the screen (get in the way of other functions)
+* Remote section- only simple actions required
 
 ## What screens should be included:
 * Home- breakdown of what applies to each profile
@@ -33,4 +34,5 @@
 <img src="https://lh6.ggpht.com/WX6fOClCSxHWnW9tSFzsrTIEQlbV1eTFriXgP92f8RNUbwL-8HaIQimfEDK6a3W_fw=h900">
 <br>
 <img src="http://www.androidcentral.com/sites/androidcentral.com/files/postimages/79186/popular.jpg">
-
+<br>
+<img src="http://i.kinja-img.com/gawker-media/image/upload/s--7LHNHXZA--/18mkjwz3eiqc6jpg.jpg">
