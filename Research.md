@@ -23,7 +23,7 @@
 * Xfinity- webiste and organization
 * Hulu
 * DVR remotes
-*<img src="http://www.laaudiofile.com/images/dish_dtvpal_dvr_remote.jpg">
+* <img src="http://www.laaudiofile.com/images/dish_dtvpal_dvr_remote.jpg">
 
 
 
